@@ -1,2 +1,2 @@
-# Trash-Classifier
+# Smart-Trash-Classifier
 This project is a deep learning–based web application that classifies trash images into 7 categories (cardboard, e-waste, glass, medical, metal, paper, and plastic) using a ResNet-18 model built with PyTorch. The backend is powered by Flask to handle image uploads and predictions, while the frontend is a simple HTML/CSS interface for user interaction. Designed for easy deployment on Firebase (frontend) and Render (backend), the app demonstrates how AI can support smarter waste management and recycling.
